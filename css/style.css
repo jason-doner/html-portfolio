@@ -40,7 +40,6 @@ nav {
 .hero-tag {
     font-family: 'Orbitron', monospace;
     color: #00ffb3;
-    /*color: rgb(0, 254, 186);*/
     letter-spacing: 0.1em;
 }
 
@@ -105,10 +104,12 @@ nav {
     letter-spacing: 0.2em;
 }
 
-.section-title {
+.section-title  span {
+    color: #ff3c6e;
+}
+
+.section-title > h2 {
     font-family: 'Orbitron', monospace;
-    font-size: 0.8rem;
-    font-weight: 700;
     letter-spacing: 0.15em;
     color: #e0e0f0;
 }
@@ -292,10 +293,6 @@ a {
 
 a:hover {
     color: #00ffb3;
-}
-
-div > h2 > span {
-    color: #ff3c6e;
 }
 
 body {
